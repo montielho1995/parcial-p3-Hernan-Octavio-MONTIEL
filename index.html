@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Registro y Login – 1° Parcial Programacion III</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <h1>Programacion III</h1>
+      <p class="subtitle">Tecnicatura Superior en Desarrollo de Software</p>
+      <p class="subtitle">Registro y Autenticación de usuario</p>
+    </header>
+
+    <!-- Tabs -->
+    <div class="tabs" role="tablist">
+      <button class="tab active" id="tab-registro" role="tab" aria-selected="true" aria-controls="panel-registro">
+        Registrarse
+      </button>
+      <button class="tab" id="tab-login" role="tab" aria-selected="false" aria-controls="panel-login">
+        Iniciar sesión
+      </button>
+    </div>
+
+    <!-- Panel Registro -->
+    <section class="panel" id="panel-registro" role="tabpanel" aria-labelledby="tab-registro">
+      <form id="form-registro" novalidate>
+
+        <div class="form-grid">
+
+          <div class="field">
+            <label for="nombre">Nombre y apellido</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Ej. Jose Gonzalez" autocomplete="name" />
+            <span class="error" id="error-nombre" aria-live="polite"></span>
+          </div>
+
+          <div class="field">
+            <label for="email-reg">Email</label>
+            <input type="email" id="email-reg" name="email" placeholder="usuario@correo.com" autocomplete="email" />
+            <span class="error" id="error-email-reg" aria-live="polite"></span>
+          </div>
+
+          <div class="field">
+            <label for="password-reg">Contraseña</label>
+            <div class="input-wrap">
+              <input type="password" id="password-reg" name="password" placeholder="Mínimo 8 caracteres + un número" autocomplete="new-password" />
+              <button type="button" class="toggle-pw" aria-label="Mostrar contraseña" data-target="password-reg">👁</button>
+            </div>
+            <span class="error" id="error-password-reg" aria-live="polite"></span>
+          </div>
+
+          <div class="field">
+            <label for="confirm-pw">Confirmar contraseña</label>
+            <div class="input-wrap">
+              <input type="password" id="confirm-pw" name="confirm-pw" placeholder="Repetí la contraseña" autocomplete="new-password" />
+              <button type="button" class="toggle-pw" aria-label="Mostrar contraseña" data-target="confirm-pw">👁</button>
+            </div>
+            <span class="error" id="error-confirm-pw" aria-live="polite"></span>
+          </div>
+
+          <div class="field">
+            <label for="fecha-nac">Fecha de nacimiento</label>
+            <input type="date" id="fecha-nac" name="fecha-nac" />
+            <span class="error" id="error-fecha-nac" aria-live="polite"></span>
+          </div>
+
+          <div class="field field-check field-full">
+            <label class="check-label">
+              <input type="checkbox" id="terminos" name="terminos" />
+              <span>Acepto los <a href="#" class="link">términos y condiciones</a></span>
+            </label>
+            <span class="error" id="error-terminos" aria-live="polite"></span>
+          </div>
+
+        </div><!-- /.form-grid -->
+
+        <div id="msg-registro" class="msg" aria-live="polite"></div>
+
+        <button type="submit" class="btn" id="btn-registro">Crear cuenta</button>
+      </form>
+    </section>
+
+    <!-- Panel Login -->
+    <section class="panel hidden" id="panel-login" role="tabpanel" aria-labelledby="tab-login">
+      <form id="form-login" novalidate>
+
+        <div class="field">
+          <label for="email-login">Email</label>
+          <input type="email" id="email-login" name="email" placeholder="usuario@correo.com" autocomplete="email" />
+          <span class="error" id="error-email-login" aria-live="polite"></span>
+        </div>
+
+        <div class="field">
+          <label for="password-login">Contraseña</label>
+          <div class="input-wrap">
+            <input type="password" id="password-login" name="password" placeholder="Tu contraseña" autocomplete="current-password" />
+            <button type="button" class="toggle-pw" aria-label="Mostrar contraseña" data-target="password-login">👁</button>
+          </div>
+          <span class="error" id="error-password-login" aria-live="polite"></span>
+        </div>
+
+        <div id="msg-login" class="msg" aria-live="polite"></div>
+
+        <button type="submit" class="btn" id="btn-login">Iniciar sesión</button>
+      </form>
+    </section>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

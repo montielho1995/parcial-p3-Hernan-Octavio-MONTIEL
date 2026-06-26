@@ -1,0 +1,11 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "msedge",
+            "request": "launch",
+            "name": "Open index.html",
+            "file": "c:\\Users\\Hernan\\Desktop\\DS-III\\Programacion III\\1° Parcial Programacion III Desarrollo front\\index.html"
+        }
+    ]
+}
